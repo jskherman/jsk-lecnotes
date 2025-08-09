@@ -1,7 +1,7 @@
 // Imports =============================================================
 
 #import "@preview/whalogen:0.2.0": ce
-#import "@preview/codly:1.1.1": codly-init, codly
+#import "@preview/codly:1.3.0": codly-init, codly
 #import "@preview/codly-languages:0.1.1": codly-languages
 #import "@preview/showybox:2.0.3": showybox
 #import "@preview/ctheorems:1.1.3": thmenv, thmrules
