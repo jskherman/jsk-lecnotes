@@ -1,4 +1,4 @@
-#import "../template.typ": *
+#import "../lib.typ": *
 
 = Introduction
 Can you then _suppose_ that those heroic men performed their famous deeds *without any motive at all*? In a free hour, when our power of choice is untrammeled and when nothing prevents our being able to do what we like best, _*every pleasure is to be welcomed and for every pain avoided*_ @netwok2020.
@@ -23,7 +23,7 @@ On the other hand, we denounce with righteous indignation and dislike men who ar
 
 But I must explain to you how all this mistaken idea of reprobating pleasure and extolling pain arose. Increase ease-of-use to where `variable` and `print()` shall be of use.
 
-#figure(caption: [Example `python` code printing text.])[#sourcecode(
+#figure(caption: [Example `python` code printing text.])[#codly()
 ```python
 if a != b:
   print("Hello world!")
@@ -32,7 +32,7 @@ else if a == b:
 else:
   print("This is a long sentence where I ramble until I get 80 characters here.")
 ```
-)] <py-test>
+] <py-test>
 
 
 To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? @stokes has a nice example.
