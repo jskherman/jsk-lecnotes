@@ -1,4 +1,4 @@
-#import "../template.typ": *
+#import "../lib.typ": *
 
 = Introduction
 Can you then _suppose_ that those heroic men performed their famous deeds *without any motive at all*? In a free hour, when our power of choice is untrammeled and when nothing prevents our being able to do what we like best, _*every pleasure is to be welcomed and for every pain avoided*_ @netwok2020.
