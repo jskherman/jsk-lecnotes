@@ -23,7 +23,7 @@ On the other hand, we denounce with righteous indignation and dislike men who ar
 
 But I must explain to you how all this mistaken idea of reprobating pleasure and extolling pain arose. Increase ease-of-use to where `variable` and `print()` shall be of use.
 
-#figure(caption: [Example `python` code printing text.])[#sourcecode(
+#figure(caption: [Example `python` code printing text.])[#codly()
 ```python
 if a != b:
   print("Hello world!")
@@ -32,7 +32,7 @@ else if a == b:
 else:
   print("This is a long sentence where I ramble until I get 80 characters here.")
 ```
-)] <py-test>
+] <py-test>
 
 
 To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? @stokes has a nice example.
